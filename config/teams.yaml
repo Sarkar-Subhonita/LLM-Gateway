@@ -1,0 +1,7 @@
+teams:
+  - name: alpha
+    api_key_sha256: 85618aafc050267954c6dc98e696ea9a9d36476a82d5278852790d2a20b3054f
+    allowed_models: [mock]
+  - name: beta
+    api_key_sha256: 05dc7e68ff1d349a19180fe2b5ab7a6c40d911d481ebfd4ae7d282d8c8cee264
+    allowed_models: [mock]
